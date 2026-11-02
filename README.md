@@ -4,8 +4,6 @@ A raylib starter that gets out of your way. **raylib, statically linked, a CMake
 build, and one short config file** — and three targets you build from your own
 machine: **Windows, Linux and the web**, with Windows buildable from Linux too.
 
-There is no framework layer here. You write ordinary raylib:
-
 ```cpp
 #include <raylib.h>
 
@@ -1613,15 +1611,6 @@ at each step. The parts worth slowing down for:
   headers and libraries, as MinGW-w64 does: where they are, and that the
   compiler is new enough for them.
 
-## What this is not
-
-This template is deliberately small. If you want fourteen build targets from
-one codebase — Android, iOS, macOS, the BSDs — with CI that boots each one and
-checks it drew something, plus a UI layer, an asset packer and an ads layer,
-that is a different project:
-[raylib_multiplatform](https://github.com/omardev29/raylib_multiplatform).
-
-This one is for when you just want to write raylib.
 
 ## License
 
